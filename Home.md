@@ -12,5 +12,6 @@ Whether you’re somebody just wanting to dig into how this thing was made, or a
 
 While the code itself is already thoroughly documented & commented, I figured an external resource to have a full, thorough explanation of everything given to you by the guy who masterminded it would be a massive help, instead of you having to figure things out from context and whatnot…
 
-Anyway, look to your left to browse through your topics of interest. Have a good one!
+Anyway, look to your right to browse through your topics of interest. Have a good one!
+
 _(PS. we’re gonna assume you’re at least familiar with how the Godot engine works)_
