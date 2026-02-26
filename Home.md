@@ -12,6 +12,8 @@ Whether you’re somebody just wanting to dig into how this thing was made, or a
 
 While the code itself is already thoroughly documented & commented, I figured an external resource to have a full, thorough explanation of everything given to you by the guy who masterminded it would be a massive help, instead of you having to figure things out from context and whatnot…
 
-Anyway, look to your right to browse through your topics of interest. Have a good one!
+The wiki is structured more like a 'how-to' guide/manual rather than what you'd usually expect from a documentation dump. This way, you'll be able to learn the inner workings of the engine _empirically_ by actually **working** with it and doing things yourself, allowing us to tie together interconnected concepts and explain them all together, rather than have everything separated and leaving you to do the guesswork. You can follow it in order (**HIGHLY recommended** if you're starting out), or just skip straight to the topic of your interest.
+
+Anyway, look to your right to start browsing. Have a good one!
 
 _(PS. we’re gonna assume you’re at least familiar with how the Godot engine works)_
