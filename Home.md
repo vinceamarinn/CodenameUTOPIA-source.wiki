@@ -24,6 +24,7 @@ _(PS. we’re gonna assume you’re at least familiar with how the Godot engine 
 
 - `addons`: Godot plugins & external tools.
 - `fonts`: Fonts used in the game's text.
+- `translations`: Contains the translations CSV file.
 
 - `audio`: Audio files.
 - `audio/music`: Soundtrack.
@@ -32,5 +33,22 @@ _(PS. we’re gonna assume you’re at least familiar with how the Godot engine 
 
 - `images`: Images and 2D assets.
 - `images/artwork`: CGs and illustrations.
-- `images/artwork`: CGs and illustrations.
-- `images/artwork`: CGs and illustrations.
+- `images/characters`: Character sprites and assets.
+- `images/minigames`: Minigame assets.
+- `images/UI`: UI assets.
+
+- `scenes`: Scene files.
+- `scenes/maps`: 3D areas, separated by name. May contain a sub folder named `area_states`.
+- `scenes/minigames`: Main minigame environment scenes.
+- `scenes/models`: 3D models and objects.
+- `scenes/templates`: Template scenes for objects, ready to drag & drop.
+- `scenes/UI`: Main UI environment scenes.
+
+- `scripts`: Scripts and resources.
+- `scripts/metadata`: Metadata .json files for certain information lists.
+- `scripts/minigames`: Minigame main handler scripts.
+- `scripts/modules`: The main Module scripts of the codebase.
+- `scripts/resources`: Custom Resources & their respectives Holder scripts.
+- `scripts/templates`: Main scripts for Template objects.
+- `scipts/trial`: Contains scripts and objects related to the Courtroom Trials (the main handler, Trial minigames, Trial Scripts):
+- `scripts/UI`: UI main handler scripts.
