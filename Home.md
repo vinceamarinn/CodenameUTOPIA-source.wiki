@@ -19,6 +19,9 @@ Anyway, look to your right to start browsing. Have a good one!
 _(PS. we’re gonna assume you’re at least familiar with how the Godot engine works)_
 
 
+***
+
+
 ### File directories & organization
 `res://`...
 
