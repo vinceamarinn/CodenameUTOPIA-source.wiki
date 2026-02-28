@@ -17,3 +17,20 @@ The wiki is structured more like a 'how-to' guide/manual rather than what you'd 
 Anyway, look to your right to start browsing. Have a good one!
 
 _(PS. we’re gonna assume you’re at least familiar with how the Godot engine works)_
+
+
+### File directories & organization
+`res://`...
+
+- `addons`: Godot plugins & external tools.
+- `fonts`: Fonts used in the game's text.
+
+- `audio`: Audio files.
+- `audio/music`: Soundtrack.
+- `audio/sfx`: Sound effects.
+- `audio/voices`: Voicelines, separated by character and context.
+
+- `images`: Images and 2D assets.
+- `images/artwork`: CGs and illustrations.
+- `images/artwork`: CGs and illustrations.
+- `images/artwork`: CGs and illustrations.
